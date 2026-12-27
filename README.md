@@ -10,10 +10,13 @@ Watches a camera and mic for whatever you describe in a sentence. Runs offline. 
 **mywonder** (private)
 Voice companion for kids. The device is an ESP32-S3: C, ESP-IDF, echo cancellation, WebRTC audio over LiveKit, MQTT, OTA. No model on the device. STT, LLM and TTS run server-side in a Python agent. Most of my firmware commits are echo, audio glitches, Wi-Fi drops and LEDs.
 
-**[outgeek](https://outgeek.me)** (private source)
+**[outgeek](https://outgeek.me)** (private)
 Maths, spelling and logic matches for kids. TypeScript, React, Cloudflare Workers, Durable Objects, Postgres.
 
 **Before**
-Trilogy: self-improving agents, evals. Sellerworx: co-founder/CTO, acquired by Capillary. redBus: infra. Amazon: automation for Kindle E-ink devices.
+Trilogy: self-improving agents, evals. 
+Sellerworx: co-founder/CTO, acquired by Capillary. 
+redBus: infra. 
+Amazon: automation for Kindle E-ink devices.
 
 Most of my code is in private repos. Notes at [mouli.page](https://mouli.page). Reach me on [LinkedIn](https://www.linkedin.com/in/mouli42).
